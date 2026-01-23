@@ -1,9 +1,7 @@
-
-import { PrismaClient } from "../../generated/prisma/client.js";
+import { PrismaClient } from "@prisma/client";
 import { cleanupOldLogs } from "../services/cleanup.service.js";
 
 async function runCleanup() {
-    //@ts-ignore
   const prisma = new PrismaClient({});
   try {
     await cleanupOldLogs(
